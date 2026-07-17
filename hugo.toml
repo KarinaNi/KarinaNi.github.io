@@ -11,9 +11,9 @@ theme = "hugo-PaperMod"
 [params.profileMode]
   enabled = true
   title = "Karina Nihalani"
-  subtitle = "A person with various interests in Computer Science, Machine Learning and Back end Development"
+  subtitle = "Cloud Systems • Serverless Architecture • Backend Engineering"
   imageUrl = "emoji.svg"
-  imageTitle = "Your image title"
+  imageTitle = "Karina"
   imageWidth = 200
   imageHeight = 250
 
@@ -23,26 +23,10 @@ theme = "hugo-PaperMod"
 
 [[params.socialIcons]]
   name = "linkedin"
-  url = "https://www.linkedin.com/in/Karina1"
-
-[[params.socialIcons]]
-  name = "Discord"
-  url = "https://www.linkedin.com/in/Karina1"
-
-[[params.socialIcons]]
-  name = "KoFi"
-  url = "https://buymeacoffee.com/karina_"
-
-[[params.socialIcons]]
-  name = "Facebook"
-  url = "https://www.linkedin.com/in/Karina1"
+  url = "https://www.linkedin.com/in/karina-nihalani"
 
 [[params.socialIcons]]
   name = "Leetcode"
-  url = "https://leetcode.com/u/Batman2701/"
-
-[[params.socialIcons]]
-  name = "Instagram"
   url = "https://leetcode.com/u/Batman2701/"
 
 [[params.socialIcons]]
