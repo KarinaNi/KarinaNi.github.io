@@ -2,89 +2,73 @@
 title = "Soccer Match Outcome Prediction"
 draft = false
 tags = ["Machine Learning", "Python", "Data Science", "Scikit-learn"]
-description = "ML pipeline comparing 7 classifiers with Bayesian optimization"
+description = "ML pipeline predicting match outcomes using feature engineering, ensemble methods, and Bayesian hyperparameter optimization"
+date = "2025"
+github = "" # Add GitHub link
+preview = "" # Add demo link
 +++
 
 ## Overview
 
-An end-to-end machine learning pipeline that predicts soccer match outcomes using advanced feature engineering, ensemble methods, and hyperparameter optimization.
+An end-to-end machine learning pipeline that predicts soccer match outcomes with **72% accuracy** using advanced feature engineering, ensemble methods, and hyperparameter optimization. Benchmarked 7 classifiers across 10 dataset variants with rigorous cross-validation.
 
-## Project Highlights
+## Problem Statement
 
-- **7 Classifier Comparison:** Random Forest, Gradient Boosting, SVM, KNN, Decision Tree, Naive Bayes, MLP Neural Network
-- **10 Dataset Variants:** Testing model robustness across different data representations
-- **3 Encoding Strategies:** One-Hot Encoding, Ordinal Encoding, MinMax Scaling
-- **3 Hyperparameter Optimizers:** Grid Search, Random Search, Bayesian Optimization
-- **25,000+ Match Records:** 6 seasons of historical data
-- **Stratified 10-Fold Cross-Validation:** Rigorous model evaluation
+Traditional sports prediction relies on domain expertise and intuition. A systematic ML approach can leverage historical match data to identify patterns and predict outcomes, enabling data-driven insights for analysts and sports enthusiasts.
 
-## Pipeline Architecture
+## Solution & Approach
 
-```
-Raw Data (25,000 matches)
-    ↓
-Feature Engineering (25 features)
-    ↓
-Encoding Strategies (OHE, Ordinal, MinMax)
-    ↓
-Model Training (7 classifiers)
-    ↓
-Hyperparameter Tuning (Grid, Random, Bayesian)
-    ↓
-Cross-Validation (10-fold, stratified)
-    ↓
-Performance Comparison & Analysis
-```
+Engineered a comprehensive pipeline combining:
+1. **Advanced Feature Engineering** - 25 features from team statistics, player ratings, and match context
+2. **Multiple Encoding Strategies** - One-Hot Encoding, Ordinal Encoding, MinMax Scaling tested across 10 dataset variants
+3. **Classifier Ensemble Comparison** - Random Forest, Gradient Boosting, SVM, KNN, Decision Trees, Naive Bayes, MLP Neural Network
+4. **Hyperparameter Optimization** - Grid Search, Random Search, and Bayesian optimization for best-in-class results
 
-## Features Engineered
+## Key Features & Achievements
 
-### Team Statistics
-- Win rate, draw rate, loss rate
-- Goals for / against averages
-- Home/away performance
-- Winning streak
-
-### Player-Level Features
-- Team average ratings (FIFA API)
-- Starting XI average rating
-- Key player presence
-
-### Match Context
-- Home advantage factor
-- Rest days between matches
-- Head-to-head history
-- Season progression
-
-## Model Performance
-
-### Best Performers
-- **Gradient Boosting:** 72% accuracy (best overall)
-- **Random Forest:** 70% accuracy
-- **MLP Neural Network:** 68% accuracy
-
-### Hyperparameter Impact
-- **Bayesian Optimization:** 3-5% improvement over Grid Search
-- **Random Search:** Faster, comparable to Grid Search
-- **Dataset Encoding:** OHE performed best for tree-based models
+- ✅ **72% Accuracy** with Gradient Boosting (best overall performance)
+- ✅ **Comprehensive Comparison** - 7 classifiers evaluated systematically
+- ✅ **Robust Feature Set** - 25 engineered features capturing team dynamics and match context
+- ✅ **Multi-strategy Testing** - 10 dataset variants and 3 encoding strategies
+- ✅ **Rigorous Validation** - Stratified 10-fold cross-validation on 25,000+ matches
+- ✅ **Optimization Analysis** - Bayesian optimization showed 3-5% improvement over Grid Search
 
 ## Technologies Used
 
-- **Data Processing:** Pandas, NumPy
-- **ML Models:** Scikit-learn
-- **Hyperparameter Tuning:** Scikit-optimize (Bayesian)
-- **Visualization:** Matplotlib, Seaborn
-- **Data Source:** FIFA API for player ratings
+**Languages:** Python 3  
+**Data Processing:** Pandas, NumPy  
+**Machine Learning:** Scikit-learn  
+**Hyperparameter Tuning:** Scikit-optimize (Bayesian)  
+**Visualization:** Matplotlib, Seaborn  
+**Data Source:** FIFA API for player ratings  
 
-## Key Learnings
+## Performance & Impact
 
-1. **Feature engineering** has 80% impact on model performance
-2. **Ensemble methods** (Gradient Boosting, Random Forest) outperform single classifiers
-3. **Bayesian optimization** efficiently finds optimal hyperparameters
-4. **Stratified cross-validation** is critical for imbalanced datasets
+- **Best Model:** Gradient Boosting with 72% accuracy
+- **Runner-up:** Random Forest at 70% accuracy
+- **Optimization Gain:** Bayesian optimization outperformed Grid Search by 3-5%
+- **Dataset:** 25,000+ match records across 6 seasons
+- **Encoding Impact:** One-Hot Encoding performed best for tree-based models
+
+## What I Learned
+
+- Feature engineering accounts for ~80% of model performance impact
+- Ensemble methods (Gradient Boosting, Random Forest) significantly outperform single classifiers
+- Bayesian optimization efficiently explores hyperparameter space vs. exhaustive search
+- Stratified cross-validation is essential for imbalanced classification tasks
+
+## Use Cases
+
+- Sports prediction platforms and analytics
+- Betting systems with data-driven insights
+- Team performance analysis
+- Player valuation and transfer predictions
 
 ---
 
-**Status:** Completed  
-**Time to Build:** ~3 weeks  
-**Dataset Size:** 25,000+ matches  
-**Model Accuracy:** 72% (Gradient Boosting)
+**Status:** Completed & Tested  
+**Duration:** ~3 weeks  
+**Dataset Size:** 25,000+ matches (6 seasons)  
+**Best Model Accuracy:** 72% (Gradient Boosting)  
+**GitHub:** [Coming soon]  
+**Live Demo:** [Coming soon]
