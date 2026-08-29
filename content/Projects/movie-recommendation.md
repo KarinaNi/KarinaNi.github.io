@@ -1,6 +1,6 @@
 +++
 title = "Movie Recommendation System"
-draft = false
+draft = true
 tags = ["Machine Learning", "Python", "Collaborative Filtering", "Data Science"]
 description = "Collaborative filtering recommendation engine with content-based and hybrid approaches"
 date = "2025"

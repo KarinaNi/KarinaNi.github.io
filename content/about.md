@@ -43,4 +43,4 @@ I'm exploring new frameworks, contributing to open source, working on side proje
 **Open to opportunities in:** USA, Europe, Middle East, India  
 **Willing to:** Relocate, work full-time, contract, or internship roles
 
-[📄 Download Resume](#) | [💻 View Projects](/projects) | [📧 Contact Me](mailto:akarina800@gmail.com)
+[📄 Download Resume](/Karina_Nihalani_Resume.docx) | [💻 View Projects](/projects) | [📧 Contact Me](mailto:akarina800@gmail.com)
