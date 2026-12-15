@@ -1,46 +1,15 @@
 +++
-title = "About Me"
-draft = false
+title = "About"
+url = "/about/"
+summary = "About Karina"
 +++
 
-# Hi, I'm Karina 👋
+I'm a backend and cloud engineer who likes measuring things. My research at Santa Clara University looked at why serverless functions are slow to start and what it costs to fix that. That work became a first-author paper at IEEE SmartCloud 2026.
 
-I'm a Computer Science graduate student at **Santa Clara University** (graduating Dec 2026) passionate about building systems that scale.
+Before grad school I spent a year and a half building internal tools and data pipelines for a financial services company in Kuwait. Much of that time went to debugging production issues in systems people depended on every day.
 
-## What I Do
+**What I'm looking for:** new grad roles in backend engineering, cloud infrastructure, and ML inference and serving infrastructure. I'm based in the San Francisco Bay Area and available from January 2027.
 
-I specialize in **backend engineering, cloud systems, and serverless architecture**. I love solving complex problems—from optimizing distributed systems to designing scalable APIs.
+**What I work with:** Python, SQL, Java, JavaScript, Bash · AWS (Lambda, API Gateway, CloudWatch, S3) · Docker, Docker Compose, GitHub Actions · Flask, SQLAlchemy, PostgreSQL, React · pytest, k6 · scikit-learn, Stable Diffusion + ControlNet
 
-## Track Record
-
-✓ **Published researcher** — First-author peer-reviewed paper on serverless cold-start reduction (IEEE SmartCloud 2026)  
-✓ **Production systems engineer** — Built automated banking pipelines and internal tools processing millions of transactions  
-✓ **Performance optimizer** — Achieved 70% reduction in processing time through system design improvements  
-✓ **Cloud architect** — Experienced with AWS Lambda, API Gateway, and serverless architecture  
-
-## My Interests
-
-- Distributed systems & scalability
-- Serverless architecture & cold-start optimization
-- Full-stack development (backend preference)
-- Performance optimization & benchmarking
-- Open source contributions
-
-## Education
-
-**M.S. Computer Science & Engineering** — Santa Clara University (Expected Dec 2026)  
-Coursework: Algorithms, Operating Systems, Cloud Computing, Databases
-
-**B.S. Computer Science & Applied Mathematics** — University of Wisconsin–Madison (2021)  
-GPA: 3.1/4.0
-
-## When I'm Not Coding
-
-I'm exploring new frameworks, contributing to open source, working on side projects, or debugging production systems.
-
----
-
-**Open to opportunities in:** USA, Europe, Middle East, India  
-**Willing to:** Relocate, work full-time, contract, or internship roles
-
-[📄 Download Resume](/Karina_Nihalani_Resume.docx) | [💻 View Projects](/projects) | [📧 Contact Me](mailto:akarina800@gmail.com)
+**Contact:** [akarina800@gmail.com](mailto:akarina800@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karina-nihalani) · [GitHub](https://github.com/KarinaNi) · [Resume (PDF)](/karina-nihalani-resume.pdf)
