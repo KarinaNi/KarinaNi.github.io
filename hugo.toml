@@ -1,53 +1,56 @@
-baseURL = "https://karinani.github.io"
+baseURL = "https://karinani.github.io/"
 languageCode = "en-us"
-title = "Home"
+title = "Karina Nihalani"
 theme = "hugo-PaperMod"
+enableRobotsTXT = true
 
 [params]
   env = "production"
+  description = "Karina Nihalani: cloud and backend engineer. Serverless performance, ML serving, distributed systems. First-author IEEE SmartCloud 2026."
+  author = "Karina Nihalani"
   defaultTheme = "auto"
-  ShowBreadCrumbs = true
+  ShowBreadCrumbs = false
+  ShowReadingTime = false
+  ShowPostNavLinks = false
+  disableSpecial1stPost = true
+  hideMeta = true
 
 [params.profileMode]
   enabled = true
   title = "Karina Nihalani"
-  subtitle = "Cloud Systems • Serverless Architecture • Backend Engineering"
+  subtitle = "Cloud and backend engineer. I make serverless and ML systems faster and cheaper to run. First-author IEEE SmartCloud 2026 paper on AWS Lambda cold starts. M.S. Computer Science & Engineering, Santa Clara University (Dec 2026). Looking for new grad backend, cloud infrastructure and ML serving roles."
   imageUrl = "emoji.svg"
   imageTitle = "Karina"
-  imageWidth = 200
-  imageHeight = 250
+  imageWidth = 160
+  imageHeight = 200
+
+  [[params.profileMode.buttons]]
+    name = "Resume (PDF)"
+    url = "karina-nihalani-resume.pdf"
+
+  [[params.profileMode.buttons]]
+    name = "Projects"
+    url = "projects/"
+
+  [[params.profileMode.buttons]]
+    name = "Publication"
+    url = "publications/"
+
+  [[params.profileMode.buttons]]
+    name = "Experience"
+    url = "experience/"
 
 [[params.socialIcons]]
-  name = "github"
-  url = "https://github.com/KarinaNi"
+  name = "email"
+  url = "mailto:akarina800@gmail.com"
 
 [[params.socialIcons]]
   name = "linkedin"
   url = "https://www.linkedin.com/in/karina-nihalani"
 
 [[params.socialIcons]]
-  name = "Leetcode"
-  url = "https://leetcode.com/u/Batman2701/"
-
-[[params.socialIcons]]
-  name = "Email"
-  url = "mailto:akarina800@gmail.com"
-
-[[params.profileMode.buttons]]
-  name = "Projects"
-  url = "projects/"
-
-[[params.profileMode.buttons]]
-  name = "About me"
-  url = "about/"
-
-[[params.profileMode.buttons]]
-  name = "Experience"
-  url = "experience/"
-
-[[params.profileMode.buttons]]
-  name = "Other"
-  url = "other/"
+  name = "github"
+  url = "https://github.com/KarinaNi"
 
 [menu]
   [[menu.main]]
@@ -56,24 +59,22 @@ theme = "hugo-PaperMod"
     url = "/projects/"
     weight = 10
   [[menu.main]]
-    identifier = "about"
-    name = "About"
-    url = "/about/"
+    identifier = "publications"
+    name = "Publication"
+    url = "/publications/"
     weight = 20
-  [[menu.main]]
-    identifier = "Blogs"
-    name = "Blogs"
-    url = "/Blogs/"
-    weight = 10
   [[menu.main]]
     identifier = "experience"
     name = "Experience"
     url = "/experience/"
     weight = 30
   [[menu.main]]
-    identifier = "other"
-    name = "Other"
-    url = "/other/"
+    identifier = "about"
+    name = "About"
+    url = "/about/"
     weight = 40
-
-
+  [[menu.main]]
+    identifier = "resume"
+    name = "Resume"
+    url = "/karina-nihalani-resume.pdf"
+    weight = 50

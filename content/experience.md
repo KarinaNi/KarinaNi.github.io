@@ -1,42 +1,36 @@
 +++
 title = "Experience"
-url = "/experience"
-summary = "Professional Experience"
+url = "/experience/"
+summary = "Research and industry experience"
 +++
 
 ## Graduate Research Assistant
-**Santa Clara University** | Jan 2025 – Present
+**Santa Clara University** · 2025 – present · Advisor: Prof. Ming-Hwa Wang
 
-- Co-authored peer-reviewed paper on serverless cold-start reduction (**HAPIC**) accepted to **IEEE SmartCloud 2026** as first author
-- Preparing extended version for **IEEE IC2E 2026**
-- Designed and executed performance benchmarks using k6 load-testing scripts with steady-state and bursty workloads on AWS Lambda
-- Analyzed latency under varying concurrency levels to validate hybrid caching strategies
-- Achieved measurable cold-start reduction across multiple runtime configurations
+- First author on a peer-reviewed paper on serverless cold-start reduction, published at IEEE SmartCloud 2026 ([details](/publications/)).
+- Instrumented an event-driven serverless service (AWS Lambda behind API Gateway) with CloudWatch telemetry.
+- Built k6 load-testing suites that simulate steady-state and bursty traffic, and analyzed latency across concurrency levels and runtime configurations.
 
-**Key Skills:** AWS Lambda, Performance Benchmarking, Serverless Architecture, Research Methodology
+**Stack:** AWS Lambda, API Gateway, CloudWatch, S3, k6, Python
 
 ---
 
-## IT Support & Software Development Intern
-**City International Exchange** | Apr 2023 – Nov 2024 | Kuwait
+## IT Support and Software Development Intern
+**City International Exchange** · Apr 2023 – Nov 2024 · Kuwait
 
-- **Engineered automated banking transaction pipelines** using Python and SQL, ensuring regulatory compliance across internal financial systems
-- **Developed web-based PDF form generation tool** for refund, recall, and amendment requests
-  - Reduced manual processing time by **~70%**
-  - Eliminated recurring data-entry errors
-- **Collaborated with cross-functional teams** (operations, compliance) to gather requirements, debug production issues, and deploy internal tools to 20+ end users
-- **Built REST API integrations** and automated data transformation tasks
-- Improved system reliability and reduced turnaround time for backend workflows
+- Built automated banking transaction pipelines in Python and SQL on PostgreSQL and MySQL, handling regulated financial data under compliance constraints.
+- Diagnosed production incidents in live financial systems, tracing failures across application code, SQL transformations and third-party API integrations.
+- Built REST API integrations and automated data transformation workflows.
+- Shipped a web-based PDF form generation tool for refund, recall and amendment requests. It cut manual processing time by about 70% and removed recurring data-entry errors.
+- Worked directly with operations and compliance teams on requirements, then shipped and supported internal tools used daily by 20+ staff.
 
-**Key Skills:** Python, SQL, REST APIs, Web Development, Production Debugging, Regulatory Compliance
+**Stack:** Python, SQL, PostgreSQL, MySQL, REST APIs
 
 ---
 
-## Education Timeline
+## Education
 
-**M.S. Computer Science & Engineering** — Santa Clara University  
-Expected Dec 2026 | GPA: (In Progress)  
-Coursework: Algorithms, Operating Systems, Cloud Computing, Databases
+**M.S. Computer Science and Engineering**, Santa Clara University · Dec 2026
+Coursework: Cloud Computing, Machine Learning, Computer Architecture, Algorithms, Operating Systems, Distributed Systems
 
-**B.S. Computer Science & Applied Mathematics** — University of Wisconsin–Madison  
-2021 | GPA: 3.1/4.0
+**B.S. Computer Science and Applied Mathematics**, University of Wisconsin–Madison · 2021
