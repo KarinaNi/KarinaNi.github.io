@@ -12,4 +12,4 @@ Before grad school I spent a year and a half building internal tools and data pi
 
 **What I work with:** Python, SQL, Java, JavaScript, Bash · AWS (Lambda, API Gateway, CloudWatch, S3) · Docker, Docker Compose, GitHub Actions · Flask, SQLAlchemy, PostgreSQL, React · pytest, k6 · scikit-learn, Stable Diffusion + ControlNet
 
-**Contact:** [akarina800@gmail.com](mailto:akarina800@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karina-nihalani) · [GitHub](https://github.com/KarinaNi) · [Resume (PDF)](/karina-nihalani-resume.pdf)
+**Contact:** [akarina800@gmail.com](mailto:akarina800@gmail.com) · [LinkedIn](https://www.linkedin.com/in/karina1) · [GitHub](https://github.com/KarinaNi) · [Resume (PDF)](/karina-nihalani-resume.pdf)
